@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爆料吃瓜COS_吃瓜COS圈最新热料盘点_COS圈趣闻与作品解析</title>
+<meta name="description" content="爆料吃瓜COS专注整理吃瓜COS圈热点趣闻、热门作品解析与圈内话题盘点，每日更新COS爆料吃瓜资讯，带你看懂COS圈新鲜事。">
+<meta name="keywords" content="爆料吃瓜COS,吃瓜COS圈,COS圈趣闻,COS作品解析">
+<meta name="author" content="爆料吃瓜COS">
+<meta property="og:title" content="爆料吃瓜COS_COS圈热点与作品解析">
+<meta property="og:description" content="吃瓜COS圈热点趣闻、热门作品解析与圈内话题盘点，每日更新。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8a6cff;
+  --brand-ink:#2a1b6b;
+  --accent:#ff5f8f;
+  --accent-2:#ffb45f;
+  --ink:#1c1f2b;
+  --ink-2:#4a5066;
+  --line:#e3e6f0;
+  --bg:#f4f5fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(42,27,107,.10);
+  --shadow-lg:0 18px 46px rgba(42,27,107,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99;transition:width .1s linear}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,245,253,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-ink);letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9e6ff;color:var(--brand-ink)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.55rem 1.1rem;border-radius:12px;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(91,61,245,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(91,61,245,.45)}
+.btn-ghost{background:#fff;color:var(--brand-ink);border:1px solid var(--line)}
+.btn-ghost:hover{background:#f0eeff}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;cursor:pointer;position:relative}
+.menu-toggle span{position:absolute;left:12px;right:12px;height:2px;background:var(--brand-ink);border-radius:2px;transition:.25s}
+.menu-toggle span:nth-child(1){top:15px}
+.menu-toggle span:nth-child(2){top:21px}
+.menu-toggle span:nth-child(3){top:27px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(138,108,255,.30),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(255,95,143,.22),transparent 40%),
+    linear-gradient(160deg,#ecebff 0%,#f6f4ff 55%,#fff0f4 100%);
+  z-index:-2;
+}
+.hero::after{
+  content:"";position:absolute;width:340px;height:340px;right:-90px;bottom:-120px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(255,180,95,.35),rgba(255,95,143,.28));filter:blur(6px);z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-ink);font-weight:700;font-size:.82rem;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw,1.1rem);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-ink);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;background:#fff;border-radius:14px;padding:.6rem .85rem;box-shadow:var(--shadow-lg);
+  font-size:.82rem;font-weight:700;color:var(--brand-ink);display:flex;align-items:center;gap:.45rem;
+  animation:floaty 5s ease-in-out infinite;
+}
+.float-card.one{left:-14px;top:14%}
+.float-card.two{right:-10px;bottom:12%;animation-delay:1.2s}
+.float-card .tag{background:var(--accent);color:#fff;border-radius:8px;padding:.05rem .4rem;font-size:.72rem}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.section-head .kicker{font-size:.82rem;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase;margin-bottom:.35rem}
+.section-head p{color:var(--ink-2);margin:0;max-width:62ch}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 筛选标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-ink)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.3)}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d6d0ff}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:#ecebff}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{position:absolute;left:.7rem;top:.7rem;background:rgba(28,31,43,.72);color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-ink)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;line-height:1.7}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;font-size:.8rem;color:#8b90a6;padding-top:.5rem;border-top:1px dashed var(--line)}
+.actions{display:flex;gap:.45rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.28rem .6rem;font-size:.8rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);font-weight:700;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-ink);background:#f5f3ff}
+.act.liked{background:#ffe9f0;border-color:#ffb9cf;color:#d7265f}
+.act.saved{background:#eaf7ef;border-color:#a9e0bd;color:#1c8a4b}
+.act.pop{animation:pop .28s ease}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.18)}100%{transform:scale(1)}}
+
+/* 榜单/列表 */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.rank-list li{
+  display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1rem;transition:.2s;
+}
+.rank-list li:hover{border-color:#d6d0ff;box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-no{
+  flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1rem;
+}
+.rank-list li:nth-child(1) .rank-no{background:linear-gradient(135deg,#ff5f8f,#ff9a6b)}
+.rank-list li:nth-child(2) .rank-no{background:linear-gradient(135deg,#ff9a6b,#ffd25f)}
+.rank-list li:nth-child(3) .rank-no{background:linear-gradient(135deg,#6b8cff,#8a6cff)}
+.rank-list h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-ink)}
+.rank-list p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* 双栏内容块 */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.9rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:#e9e6ff;color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* 归档时间轴 */
+.archive{display:grid;gap:.9rem}
+.arch-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;background:#fff;
+  border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+}
+.arch-date{font-weight:800;color:var(--brand);font-size:.9rem;line-height:1.4}
+.arch-date small{display:block;color:#8b90a6;font-weight:600;font-size:.75rem}
+.arch-item h3{margin:0 0 .25rem;font-size:1rem}
+.arch-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;color:var(--brand-ink);
+  padding:1rem 1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand),#7b4dff 55%,var(--accent));
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);text-align:center;box-shadow:var(--shadow-lg);
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 auto 1.2rem}
+.sub-form{display:flex;gap:.6rem;max-width:480px;margin:0 auto;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 220px;border:none;border-radius:12px;padding:.75rem 1rem;font:inherit;color:var(--ink);
+}
+.sub-form input::placeholder{color:#9aa0b8}
+.sub-form .btn{background:#fff;color:var(--brand-ink)}
+.sub-note{margin-top:.8rem;font-size:.82rem;color:rgba(255,255,255,.85);min-height:1.2em}
+
+/* 页脚 */
+.site-footer{background:#15132b;color:#c9c7e0;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c9c7e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#a9a7c4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8e8cab}
+
+/* 悬浮按钮与 Toast */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(91,61,245,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:80px;transform:translate(-50%,14px);background:#15132b;color:#fff;
+  padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/9}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;left:4vw;right:4vw;top:100%;margin-top:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow-lg);padding:.6rem;flex-direction:column;gap:.15rem;
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .85rem;display:block}
+  .nav-bar{position:relative}
+  .two-col{grid-template-columns:1fr}
+  .arch-item{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .float-card{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .rank-list li{flex-direction:row}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="爆料吃瓜COS 首页">
+      <span class="dot" aria-hidden="true">COS</span>
+      爆料吃瓜COS
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hot" class="active">热料速递</a></li>
+        <li><a href="#topic">话题聚焦</a></li>
+        <li><a href="#rank">本周榜</a></li>
+        <li><a href="#guide">作品解析</a></li>
+        <li><a href="#archive">时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="copyLink" type="button">分享本页</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>吃瓜COS圈 · 每日更新</span>
+        <h1>爆料吃瓜COS：把COS圈的新鲜事<em>讲明白</em></h1>
+        <p class="lead">这里是专属于吃瓜COS圈的内容站点。我们用简洁的方式整理热门作品、圈内话题与现场趣闻，让你在通勤的十分钟里，看懂一整天的COS热点。不夸张、不跟风，只做有依据的梳理与解读。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看今日热料</a>
+          <a class="btn btn-ghost" href="#topic">了解话题背景</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据">
+          <div class="stat"><b>1200+</b><span>累计收录作品解析</span></div>
+          <div class="stat"><b>365</b><span>全年持续更新</span></div>
+          <div class="stat"><b>18</b><span>覆盖创作与活动板块</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=900&q=70" alt="COS圈主题活动现场，参与者与展位灯牌，对应爆料吃瓜COS内容场景" loading="lazy" width="900" height="675">
+        <span class="float-card one"><span class="tag">热</span>新话题已上线</span>
+        <span class="float-card two"><span class="tag">新</span>本周榜单已更新</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热料速递 -->
+  <section id="hot" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Hot Feed</div>
+          <h2>热料速递 · 爆料吃瓜COS每日看点</h2>
+          <p>围绕COS圈近期讨论度较高的作品、活动与创作者动态，按主题分类整理。点击标签可以筛选出你关心的那一类，点赞与收藏会在本地即时保存状态。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="coser" aria-pressed="false">创作者</button>
+        <button class="chip" type="button" data-filter="event" aria-pressed="false">线下活动</button>
+        <button class="chip" type="button" data-filter="work" aria-pressed="false">作品解析</button>
+        <button class="chip" type="button" data-filter="topic" aria-pressed="false">圈内话题</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="coser">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=800&q=70" alt="COS创作者的服装细节与道具准备过程，对应爆料吃瓜COS创作者栏目" loading="lazy" width="800" height="500">
+            <span class="card-tag">创作者</span>
+          </div>
+          <div class="card-body">
+            <h3>新晋COS创作者的筹备日记受关注</h3>
+            <p>从服装打样到道具上色，一位新晋创作者完整记录了三十天的筹备过程。评论区讨论最多的，是细节还原与整体气质之间的取舍。</p>
+            <div class="card-meta">
+              <span>12月22日</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞">♥ <span class="n">128</span></button>
+                <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="event">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="COS主题线下活动的展区与人群，对应爆料吃瓜COS活动报道" loading="lazy" width="800" height="500">
+            <span class="card-tag">线下活动</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季线下活动的入场与拍摄秩序优化</h3>
+            <p>多场冬季活动公布了更细致的分区拍摄规则，减少热门点位排队时间。主办方表示，清晰动线比增加布景更能提升体验。</p>
+            <div class="card-meta">
+              <span>12月20日</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞">♥ <span class="n">96</span></button>
+                <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="COS作品的法术特效与灯光氛围呈现，对应爆料吃瓜COS作品解析栏目" loading="lazy" width="800" height="500">
+            <span class="card-tag">作品解析</span>
+          </div>
+          <div class="card-body">
+            <h3>冷色系棚拍如何做出通透的层次感</h3>
+            <p>同一套服装在两种打光方案下呈现出完全不同的质感。解析指出，主光角度与补光比例的微调，往往比滤镜更影响最终观感。</p>
+            <div class="card-meta">
+              <span>12月19日</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞">♥ <span class="n">203</span></button>
+                <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="topic">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="COS圈讨论场景下的人物背影与灯光，对应爆料吃瓜COS圈内话题" loading="lazy" width="800" height="500">
+            <span class="card-tag">圈内话题</span>
+          </div>
+          <div class="card-body">
+            <h3>关于照片二创与署名的讨论持续升温</h3>
+            <p>不少创作者在作品说明中加入了更清晰的署名与转载规范。讨论的核心是：二次编辑是否应当提前获得明确许可。</p>
+            <div class="card-meta">
+              <span>12月18日</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞">♥ <span class="n">157</span></button>
+                <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="coser">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?auto=format&fit=crop&w=800&q=70" alt="COS创作者在化妆镜前整理妆容，对应爆料吃瓜COS人物报道" loading="lazy" width="800" height="500">
+            <span class="card-tag">创作者</span>
+          </div>
+          <div class="card-body">
+            <h3>妆容细节成为新人入圈的关键门槛</h3>
+            <p>多位资深创作者建议新人先确定脸型轮廓与角色气质，再决定是否堆叠色彩。过度修饰反而容易削弱角色辨识度。</p>
+            <div class="card-meta">
+              <span>12月17日</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞">♥ <span class="n">74</span></button>
+                <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1618556450991-2f1af64e8191?auto=format&fit=crop&w=800&q=70" alt="外景拍摄中的建筑与光影，对应爆料吃瓜COS外景作品解析" loading="lazy" width="800" height="500">
+            <span class="card-tag">作品解析</span>
+          </div>
+          <div class="card-body">
+            <h3>外景实拍的时间选择决定成片上限</h3>
+            <p>日出后与日落前一小时的侧光，能自然勾勒服装材质。硬光时段更适合需要强轮廓的题材，理解光线比堆道具更有效。</p>
+            <div class="card-meta">
+              <span>12月16日</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞">♥ <span class="n">142</span></button>
+                <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 话题聚焦 -->
+  <section id="topic">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Focus</div>
+          <h2>话题聚焦 · 吃瓜COS圈正在讨论什么</h2>
+          <p>爆料吃瓜COS关注的不只是现场热闹，更是讨论背后的规则与共识。下面三组话题，代表了近期COS圈最常见的关注方向。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3>从围观到理解：话题背后的逻辑</h3>
+          <p>一则COS相关的爆料之所以能迅速扩散，往往因为它触及了创作者共同面对的问题：版权边界、拍摄礼貌、场地秩序，以及内容与角色是否匹配。相比之下，单纯的情绪化评论生命周期很短，而涉及行业习惯的讨论更容易沉淀为共识。</p>
+          <p>因此我们在整理每一次热点时，会尽量补全前因后果：这条消息出自哪场活动，涉及哪些角色与作品，当时的现场条件如何。把背景交代清楚，吃瓜才不至于变成误读。</p>
+          <ul class="check-list">
+            <li>还原时间线：事件何时发生、何时扩散、何时出现澄清。</li>
+            <li>区分事实与观点：哪些是可核对的细节，哪些只是个人判断。</li>
+            <li>保留不同声音：避免单一视角带来的片面结论。</li>
+            <li>关注后续影响：话题是否推动规则更新或流程改善。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="灯光与人群构成的COS圈话题讨论氛围，对应爆料吃瓜COS话题聚焦" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- 本周榜 -->
+  <section id="rank" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Weekly Rank</div>
+          <h2>本周榜 · 热度最高的五个话题</h2>
+          <p>榜单依据讨论量、转发与互动综合排序，每周更新一次。排名只代表当周关注度，不代表对内容质量或价值观的评判。</p>
+        </div>
+      </div>
+
+      <ol class="rank-list">
+        <li>
+          <span class="rank-no">1</span>
+          <div>
+            <h3>角色还原度评审标准再被讨论</h3>
+            <p>服装材质、发型弧度与神态还原，哪个权重更高？本周相关作品下的争论最为集中，也让不少新人开始重新审视自己的准备清单。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">2</span>
+          <div>
+            <h3>活动拍摄礼仪提示牌获好评</h3>
+            <p>多家活动现场增设拍摄提示，明确征得同意后方可拍摄的原则。参与者反馈，规则前置之后，现场沟通效率明显提高。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">3</span>
+          <div>
+            <h3>低成本道具的质感升级思路</h3>
+            <p>用基础板材配合喷涂与做旧，同样能做出接近实物观感的效果。相关分享在作品解析中被反复引用，成为新人参考重点。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">4</span>
+          <div>
+            <h3>冬季室外拍摄的保暖与造型平衡</h3>
+            <p>如何在镜头之外保持体感舒适，是冬季讨论度很高的话题。分层穿搭与局部暖贴方案，被更多创作者纳入筹备流程。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">5</span>
+          <div>
+            <h3>作品署名与二次编辑的规范细化</h3>
+            <p>越来越多作品在发布时附带清晰的授权说明，减少后续沟通成本。这被视为COS圈内容规范化进程中的一个积极信号。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 作品解析 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Guide</div>
+          <h2>作品解析 · 把一次拍摄拆成可复用的方法</h2>
+          <p>爆料吃瓜COS整理了三类常见题材的解析要点，帮助你在围观的同时看懂门道。以下内容适用于多数角色题材，可作为拍摄前的检查参考。</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="COS棚拍布光与团队协作场景，对应爆料吃瓜COS作品解析" loading="lazy" width="800" height="500">
+            <span class="card-tag">棚拍</span>
+          </div>
+          <div class="card-body">
+            <h3>棚拍：先定氛围，再定光位</h3>
+            <p>确定角色所处环境的明暗基调，再决定主光方向。需要清冷感时，可降低色温并使用较大面积的柔光；需要戏剧张力时，缩小光源面积拉开明暗反差。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="COS外景拍摄中的自然光线与建筑背景，对应爆料吃瓜COS外景解析" loading="lazy" width="800" height="500">
+            <span class="card-tag">外景</span>
+          </div>
+          <div class="card-body">
+            <h3>外景：环境要为人让路</h3>
+            <p>背景信息过多会分散注意力。选择线条简洁、色彩不抢眼的场地，把视觉重心留给服装与动作。拍摄前用手机先试构图，往往能省下大量现场时间。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=70" alt="COS后期调色与画面层次处理示意，对应爆料吃瓜COS后期解析" loading="lazy" width="800" height="500">
+            <span class="card-tag">后期</span>
+          </div>
+          <div class="card-body">
+            <h3>后期：克制是最高的技巧</h3>
+            <p>保留皮肤与布料的真实质感，避免过度磨皮与饱和堆叠。统一整体色温后再做局部提亮，画面会更有层次，也更经得起放大观看。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="two-col" style="margin-top:2rem">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="COS拍摄现场的设备与服装整理，对应爆料吃瓜COS筹备流程" loading="lazy" width="900" height="720">
+        <div>
+          <h3>一次拍摄的完整筹备清单</h3>
+          <p>从选题到成片，通常需要经过选题确认、服装道具准备、妆造试装、场地踩点、实拍与后期六个阶段。每个阶段留下记录，既方便复盘，也能在出现争议时提供说明依据。</p>
+          <p>对于关注爆料吃瓜COS的读者来说，理解这套流程有助于判断一条消息的可信度：越是具体的细节，越能体现它是否出自真实经历而非凭空拼接。</p>
+          <ul class="check-list">
+            <li>选题确认：角色出处、气质关键词与目标观众。</li>
+            <li>服装道具：分批采购、预留修改时间与预算余量。</li>
+            <li>试装记录：不同光线下确认妆造效果。</li>
+            <li>场地踩点：确认是否可以顺利拍摄与获得场地许可。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="archive" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Timeline</div>
+          <h2>时间线 · 近期动态一览</h2>
+          <p>按时间顺序记录与COS圈相关的公开动态，便于快速回顾。内容以公开信息与现场反馈为基础，不含未经确认的推测。</p>
+        </div>
+      </div>
+
+      <div class="archive">
+        <article class="arch-item">
+          <div class="arch-date">12月23日<small>2026</small></div>
+          <div>
+            <h3>多场活动公布新一轮分区拍摄安排</h3>
+            <p>热门点位采用限时拍摄与轮换入场的方式，减少长时间排队。主办方同步更新了拍摄礼仪提示，强调征得同意后再举起相机。</p>
+          </div>
+        </article>
+        <article class="arch-item">
+          <div class="arch-date">12月20日<small>2026</small></div>
+          <div>
+            <h3>创作者联合发起署名倡议</h3>
+            <p>数十位创作者在作品说明中加入统一的署名与转载规范模板，呼吁在二次编辑前先沟通。倡议获得较多正面回应。</p>
+          </div>
+        </article>
+        <article class="arch-item">
+          <div class="arch-date">12月15日<small>2026</small></div>
+          <div>
+            <h3>冬季室内棚拍预约趋于紧张</h3>
+            <p>由于室外气温偏低，室内棚拍需求上升，周末时段预约明显提前。部分摄影团队建议错峰安排，以保证充分的布光时间。</p>
+          </div>
+        </article>
+        <article class="arch-item">
+          <div class="arch-date">12月10日<small>2026</small></div>
+          <div>
+            <h3>新人入门分享进入密集发布期</h3>
+            <p>围绕妆造基础、道具制作与拍摄沟通的入门内容集中出现，讨论氛围偏向互助。老创作者在评论区补充了大量实操建议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">FAQ</div>
+          <h2>常见问答 · 关于爆料吃瓜COS你想知道的</h2>
+          <p>点击问题即可展开回答。若仍有疑问，可以通过页脚的投稿入口与我们联系。</p>
+        </div>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爆料吃瓜COS的内容来源是什么？</button>
+          <div class="faq-a"><p>内容主要来自公开活动信息、创作者公开发布的筹备记录与作品说明，以及读者提供的线索。我们在整理时会尽量补充时间、场地与背景，避免断章取义。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条COS圈爆料是否可信？</button>
+          <div class="faq-a"><p>建议关注三点：是否有可核对的时间地点，是否包含具体细节，是否有当事人或主办方的回应。只有情绪与转述、缺少细节来源的消息，应当谨慎对待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">参与线下活动拍摄需要注意什么？</button>
+          <div class="faq-a"><p>拍摄前先征得对方同意，避免在他人补妆、用餐或休息时突然举起相机。使用闪光灯前礼貌询问，拍摄后及时表示感谢，不随意公开未经同意的近景照片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新人该如何开始自己的第一套COS？</button>
+          <div class="faq-a"><p>建议从符合自身气质的角色入手，先把妆造与服装基础做扎实，再考虑复杂道具。预算有限时可以优先保证发型与整体配色，细节可以在后续版本中逐步优化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的内容没有出现在当周榜单中？</button>
+          <div class="faq-a"><p>榜单以当周讨论量、转发与互动综合排序，时间窗口较短，因此部分优质内容可能因发布较早或讨论分散而未进入前列。榜单之外的内容同样会持续收录在作品解析栏目中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅每周COS圈热料摘要</h2>
+        <p>每周一封邮件，精选当周值得关注的爆料吃瓜COS话题与作品解析，不做无意义的推送。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+        <div class="sub-note" id="subNote" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>爆料吃瓜COS</h4>
+        <p>吃瓜COS圈的日常观察与内容整理站，围绕创作者、线下活动、作品解析与圈内话题，提供可持续、可回看的资讯入口。</p>
+      </div>
+      <div>
+        <h4>核心栏目</h4>
+        <ul>
+          <li><a href="#hot">热料速递</a></li>
+          <li><a href="#topic">话题聚焦</a></li>
+          <li><a href="#rank">本周榜</a></li>
+          <li><a href="#guide">作品解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用入口</h4>
+        <ul>
+          <li><a href="#archive">近期时间线</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@cos-gossip.example">线索与投稿邮箱</a></li>
+          <li><a href="#faq">内容说明与更正</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爆料吃瓜COS · 内容仅供交流参考</span>
+      <span>爆料吃瓜COS|吃瓜COS圈|COS圈趣闻|COS作品解析</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制，快去分享吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制，快去分享吧');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=match?'':'none';
+        if(match)shown++;
+      });
+      showToast(f==='all'?'已显示全部内容':'已筛选出 '+shown+' 条内容');
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var val=parseInt(n.textContent,10)||0;
+      if(btn.classList.toggle('liked')){
+        n.textContent=val+1;
+        btn.setAttribute('aria-label','已点赞');
+      }else{
+        n.textContent=val;
+      }
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.innerHTML=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-label',saved?'已收藏':'收藏');
+      showToast(saved?'已加入收藏，下次可以直接回看':'已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  // 订阅表单
+  var form=document.getElementById('subForm');
+  var note=document.getElementById('subNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    if(!email){
+      note.textContent='请填写邮箱地址后再提交。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      note.textContent='邮箱格式似乎不正确，请检查后重试。';
+      return;
+    }
+    note.textContent='订阅成功，下一封《爆料吃瓜COS》周报将发送至 '+email+'。';
+    form.reset();
+  });
+
+  // 回到顶部 + 进度条 + 导航高亮
+  var toTop=document.getElementById('toTop');
+  var bar=document.getElementById('progress');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAs=Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  function onScroll(){
+    var y=window.scrollY||document.documentElement.scrollTop;
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?(y/h*100):0)+'%';
+    toTop.classList.toggle('show',y>420);
+    var current='hot';
+    sections.forEach(function(s){
+      if(s.offsetTop-120<=y)current=s.id;
+    });
+    navAs.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"爆料吃瓜COS",
+      "description":"爆料吃瓜COS专注整理吃瓜COS圈热点趣闻、热门作品解析与圈内话题盘点。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"爆料吃瓜COS",
+      "url":"https://example.com/",
+      "description":"吃瓜COS圈的内容整理与话题观察站点。",
+      "email":"hello@cos-gossip.example"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"爆料吃瓜COS的内容来源是什么？","acceptedAnswer":{"@type":"Answer","text":"内容主要来自公开活动信息、创作者公开发布的筹备记录与作品说明，以及读者提供的线索，整理时会补充时间、场地与背景。"}},
+        {"@type":"Question","name":"如何判断一条COS圈爆料是否可信？","acceptedAnswer":{"@type":"Answer","text":"关注是否有可核对的时间地点、是否包含具体细节、是否有当事人或主办方回应，缺少细节来源的消息应谨慎对待。"}},
+        {"@type":"Question","name":"参与线下活动拍摄需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"拍摄前先征得同意，使用闪光灯前礼貌询问，不随意公开未经同意的近景照片。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
